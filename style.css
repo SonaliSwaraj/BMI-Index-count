@@ -1,0 +1,31 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.container{
+    height: 500px;
+    width: 400px;
+    background-color:grey;
+    gap: 20px;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+}
+#height{
+    gap: 4px;
+    padding: 10px;
+}
+#weight{
+    gap: 4px;
+     padding: 10px;
+}
+#results{
+    gap: 4px;
+     padding: 10px;
+}
+#weight-guide{
+    gap: 4px;
+     padding: 10px;
+}
